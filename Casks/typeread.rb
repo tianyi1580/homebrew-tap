@@ -1,8 +1,8 @@
 cask "typeread" do
-  version "0.1.19"
-  sha256 "04bb31c2ce05c7c11e12700791cab1a02b4d63b2734567df1d3d732e6068a3f6"
+  version "0.1.20"
+  sha256 "c2376e9434b14f9b5a82d1adbb43de022d147c1fd7bd0086456e5010636074f2"
 
-  url "https://github.com/tianyi1580/typeread/releases/download/v#{version}/TypeRead_0.1.19_universal.dmg"
+  url "https://github.com/tianyi1580/typeread/releases/download/v#{version}/TypeRead_0.1.20_universal.dmg"
   name "TypeRead"
   desc "A minimalist, beautiful typing practice app for readers"
   homepage "https://github.com/tianyi1580/typeread"
